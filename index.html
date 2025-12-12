@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Versión B - Bien Estructurada</title>
+  <link rel="stylesheet" href="B.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="brand">Mi Sitio</a>
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu">Menú</button>
+        <ul id="main-menu" class="nav-list">
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#about">Acerca</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="site-main" role="main">
+    <section class="hero" aria-label="Presentación principal">
+      <div class="container">
+        <h1>Soluciones digitales profesionales</h1>
+        <p>Diseñamos sitios accesibles, rápidos y fáciles de mantener.</p>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-label="Servicios">
+      <div class="container">
+        <h2>Servicios</h2>
+        <article class="service-card" aria-labelledby="s1">
+          <img src="img/desarrollo.jpg" alt="Ejemplo de diseño web" width="800" height="533" loading="lazy">
+          <h3 id="s1">Diseño web</h3>
+          <p>Diseño con HTML semántico, CSS modular y buenas prácticas.</p>
+        </article>
+
+        <article class="service-card" aria-labelledby="s2">
+          <h3 id="s2">Mantenimiento</h3>
+          <p>Mantenimiento con código limpio y despliegues controlados.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-label="Contacto">
+      <div class="container">
+        <h2>Contacto</h2>
+        <form id="contact-form" class="form" action="#" method="post" aria-label="Formulario de contacto">
+          <div class="form-row">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Correo</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="form-row">
+            <button type="submit" class="btn">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2025 Mi Sitio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="B.js" defer></script>
+</body>
+</html>
